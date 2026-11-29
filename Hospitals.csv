@@ -1,0 +1,11 @@
+HospitalID,HospitalName,City,State,Region,BedCapacity
+H001,City Care Hospital,Ahmedabad,Gujarat,West,500
+H002,LifeLine Hospital,Surat,Gujarat,West,350
+H003,Apollo Medical Center,Vadodara,Gujarat,West,400
+H004,Shree Health Hospital,Rajkot,Gujarat,West,300
+H005,Metro Hospital,Mumbai,Maharashtra,West,700
+H006,Sunrise Hospital,Pune,Maharashtra,West,450
+H007,Global Care Hospital,Delhi,Delhi,North,600
+H008,National Hospital,Jaipur,Rajasthan,North,350
+H009,Care Plus Hospital,Bengaluru,Karnataka,South,550
+H010,Health First Hospital,Chennai,Tamil Nadu,South,450

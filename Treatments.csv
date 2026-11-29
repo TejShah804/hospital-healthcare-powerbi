@@ -1,0 +1,33 @@
+TreatmentID,TreatmentName,DepartmentID
+T001,Angioplasty,DEP01
+T002,ECG & Stress Test,DEP01
+T003,Bypass Surgery,DEP01
+T004,Cardiac Consultation,DEP01
+T005,MRI & Neuro Evaluation,DEP02
+T006,Stroke Management,DEP02
+T007,Epilepsy Treatment,DEP02
+T008,Migraine Therapy,DEP02
+T009,Knee Replacement,DEP03
+T010,Fracture Fixation,DEP03
+T011,Arthroscopy,DEP03
+T012,Physiotherapy,DEP03
+T013,Pediatric Checkup,DEP04
+T014,Vaccination,DEP04
+T015,Pneumonia Care,DEP04
+T016,Neonatal Care,DEP04
+T017,Skin Biopsy,DEP05
+T018,Acne Treatment,DEP05
+T019,Laser Therapy,DEP05
+T020,Allergy Treatment,DEP05
+T021,Chemotherapy,DEP06
+T022,Radiation Therapy,DEP06
+T023,Tumor Surgery,DEP06
+T024,Oncology Screening,DEP06
+T025,General Checkup,DEP07
+T026,Fever & Infection,DEP07
+T027,Diabetes Management,DEP07
+T028,Typhoid/Dengue Care,DEP07
+T029,Normal Delivery,DEP08
+T030,C-Section,DEP08
+T031,Prenatal Care,DEP08
+T032,Hysterectomy,DEP08

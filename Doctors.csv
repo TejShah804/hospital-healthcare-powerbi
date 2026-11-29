@@ -1,0 +1,16 @@
+DoctorID,DoctorName,Specialization,DepartmentID,Experience,JoiningDate,HospitalID
+D001,Dr. Raj Sharma,Cardiology,DEP01,15,2020-08-02,H001
+D002,Dr. Priya Mehta,Neurology,DEP02,12,2018-08-07,H001
+D003,Dr. Amit Patel,Orthopedics,DEP03,10,2018-11-14,H002
+D004,Dr. Neha Shah,Pediatrics,DEP04,8,2021-03-10,H002
+D005,Dr. Karan Joshi,Dermatology,DEP05,7,2019-11-06,H003
+D006,Dr. Riya Desai,Oncology,DEP06,18,2018-07-15,H003
+D007,Dr. Manish Shah,General Medicine,DEP07,14,2019-04-07,H004
+D008,Dr. Pooja Patel,Gynecology,DEP08,11,2018-05-31,H004
+D009,Dr. Rahul Mehta,Cardiology,DEP01,20,2018-08-31,H005
+D010,Dr. Sneha Joshi,Neurology,DEP02,9,2021-07-21,H005
+D011,Dr. Jay Patel,Orthopedics,DEP03,13,2018-07-11,H006
+D012,Dr. Kavita Shah,Pediatrics,DEP04,6,2021-11-06,H006
+D013,Dr. Dhruv Mehta,Oncology,DEP06,16,2019-04-17,H007
+D014,Dr. Meera Patel,Dermatology,DEP05,8,2020-06-19,H007
+D015,Dr. Rohan Shah,General Medicine,DEP07,10,2018-10-31,H008
